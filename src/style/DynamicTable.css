@@ -1,0 +1,74 @@
+.table-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+.custom-table {
+  width: 900px;
+  min-width: 1000px;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  font-family: "Inter", sans-serif;
+  color: #fff;
+}
+
+.custom-table thead {
+  background: #663399;
+}
+
+.custom-table th {
+  padding: 0.9rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+.custom-table td {
+  padding: 0.8rem;
+  font-size: 0.9rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  max-width: 200px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.custom-table tbody tr:hover {
+  background: rgba(102, 51, 153, 0.3);
+  transition: background 0.2s ease;
+}
+
+.no-data {
+  text-align: center;
+  padding: 1rem;
+  font-style: italic;
+  color: #ddd;
+}
+
+.custom-table td:last-child,
+.custom-table th:last-child {
+  text-align: center;
+  width: 80px;
+}
+
+@media (max-width: 1000px) {
+  .custom-table {
+    width: 100%;
+    min-width: 700px;
+  }
+
+  .custom-table th,
+  .custom-table td {
+    font-size: 0.85rem;
+    padding: 0.6rem;
+  }
+}
+
